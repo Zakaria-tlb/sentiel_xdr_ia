@@ -1,0 +1,973 @@
+{
+  "dataset": "official",
+  "profile": "soc",
+  "thresholds_soc": {
+    "xgboost": 0.802943229675293,
+    "hybrid_isolation": 1.01
+  },
+  "protocol": "Seuils fixés uniquement sur validation : rappel maximal sous FPR XGBoost ≤ 2 %, puis récupération Isolation Forest sous +0,5 point FPR. Même test isolé que le benchmark principal, pas un nouveau test indépendant.",
+  "validations": {
+    "xgboost": {
+      "precision": 0.9890706626340391,
+      "recall": 0.911272957568081,
+      "fpr": 0.01986258588382261,
+      "accuracy": 0.9344400084051271,
+      "f1_binary": 0.9485793394422836,
+      "pr_auc": 0.9965063665145197,
+      "roc_auc": 0.9931388749669203,
+      "macro_f1": 0.6290436021902039,
+      "tn": 7846,
+      "fp": 159,
+      "fn": 1401,
+      "tp": 14389,
+      "latency_ms_1000": 64.77718299998969,
+      "train_seconds": null,
+      "per_class": [
+        {
+          "classe": "Normal",
+          "support": 8005,
+          "recall": 0.9801374141161774,
+          "detection_recall": 0.9801374141161774
+        },
+        {
+          "classe": "Analysis",
+          "support": 274,
+          "recall": 0.145985401459854,
+          "detection_recall": 0.8248175182481752
+        },
+        {
+          "classe": "Backdoor",
+          "support": 214,
+          "recall": 0.1542056074766355,
+          "detection_recall": 0.985981308411215
+        },
+        {
+          "classe": "DoS",
+          "support": 1743,
+          "recall": 0.7051061388410786,
+          "detection_recall": 0.9954102122776821
+        },
+        {
+          "classe": "Exploits",
+          "support": 4860,
+          "recall": 0.6166666666666667,
+          "detection_recall": 0.9806584362139917
+        },
+        {
+          "classe": "Fuzzers",
+          "support": 2591,
+          "recall": 0.4272481667309919,
+          "detection_recall": 0.5264376688537244
+        },
+        {
+          "classe": "Generic",
+          "support": 4686,
+          "recall": 0.9807938540332907,
+          "detection_recall": 0.9997865983781477
+        },
+        {
+          "classe": "Reconnaissance",
+          "support": 1219,
+          "recall": 0.7407711238720263,
+          "detection_recall": 0.9958982772764561
+        },
+        {
+          "classe": "Shellcode",
+          "support": 177,
+          "recall": 0.8587570621468926,
+          "detection_recall": 0.9152542372881356
+        },
+        {
+          "classe": "Worms",
+          "support": 26,
+          "recall": 0.7692307692307693,
+          "detection_recall": 1.0
+        }
+      ],
+      "confusion": [
+        [
+          7846,
+          3,
+          0,
+          2,
+          17,
+          120,
+          1,
+          6,
+          9,
+          1,
+          0
+        ],
+        [
+          48,
+          40,
+          0,
+          158,
+          28,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          33,
+          132,
+          40,
+          1,
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        [
+          8,
+          1,
+          0,
+          1229,
+          433,
+          16,
+          0,
+          25,
+          30,
+          1,
+          0
+        ],
+        [
+          94,
+          1,
+          5,
+          1484,
+          2997,
+          38,
+          5,
+          175,
+          54,
+          7,
+          0
+        ],
+        [
+          1227,
+          5,
+          0,
+          162,
+          57,
+          1107,
+          5,
+          3,
+          24,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          41,
+          40,
+          3,
+          4596,
+          3,
+          1,
+          1,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          209,
+          96,
+          2,
+          2,
+          903,
+          1,
+          1,
+          0
+        ],
+        [
+          15,
+          0,
+          0,
+          0,
+          4,
+          5,
+          0,
+          1,
+          152,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          5,
+          1,
+          0,
+          0,
+          0,
+          20,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "confusion_labels": [
+        "Normal",
+        "Analysis",
+        "Backdoor",
+        "DoS",
+        "Exploits",
+        "Fuzzers",
+        "Generic",
+        "Reconnaissance",
+        "Shellcode",
+        "Worms",
+        "Anomaly"
+      ],
+      "notes": "Seuils fixés uniquement sur validation : rappel maximal sous FPR XGBoost ≤ 2 %, puis récupération Isolation Forest sous +0,5 point FPR. Même test isolé que le benchmark principal, pas un nouveau test indépendant."
+    },
+    "hybrid": {
+      "precision": 0.9890706626340391,
+      "recall": 0.911272957568081,
+      "fpr": 0.01986258588382261,
+      "accuracy": 0.9344400084051271,
+      "f1_binary": 0.9485793394422836,
+      "pr_auc": 0.9965063665145197,
+      "roc_auc": 0.9931388749669203,
+      "macro_f1": 0.6290436021902039,
+      "tn": 7846,
+      "fp": 159,
+      "fn": 1401,
+      "tp": 14389,
+      "latency_ms_1000": 97.19563900000594,
+      "train_seconds": null,
+      "per_class": [
+        {
+          "classe": "Normal",
+          "support": 8005,
+          "recall": 0.9801374141161774,
+          "detection_recall": 0.9801374141161774
+        },
+        {
+          "classe": "Analysis",
+          "support": 274,
+          "recall": 0.145985401459854,
+          "detection_recall": 0.8248175182481752
+        },
+        {
+          "classe": "Backdoor",
+          "support": 214,
+          "recall": 0.1542056074766355,
+          "detection_recall": 0.985981308411215
+        },
+        {
+          "classe": "DoS",
+          "support": 1743,
+          "recall": 0.7051061388410786,
+          "detection_recall": 0.9954102122776821
+        },
+        {
+          "classe": "Exploits",
+          "support": 4860,
+          "recall": 0.6166666666666667,
+          "detection_recall": 0.9806584362139917
+        },
+        {
+          "classe": "Fuzzers",
+          "support": 2591,
+          "recall": 0.4272481667309919,
+          "detection_recall": 0.5264376688537244
+        },
+        {
+          "classe": "Generic",
+          "support": 4686,
+          "recall": 0.9807938540332907,
+          "detection_recall": 0.9997865983781477
+        },
+        {
+          "classe": "Reconnaissance",
+          "support": 1219,
+          "recall": 0.7407711238720263,
+          "detection_recall": 0.9958982772764561
+        },
+        {
+          "classe": "Shellcode",
+          "support": 177,
+          "recall": 0.8587570621468926,
+          "detection_recall": 0.9152542372881356
+        },
+        {
+          "classe": "Worms",
+          "support": 26,
+          "recall": 0.7692307692307693,
+          "detection_recall": 1.0
+        }
+      ],
+      "confusion": [
+        [
+          7846,
+          3,
+          0,
+          2,
+          17,
+          120,
+          1,
+          6,
+          9,
+          1,
+          0
+        ],
+        [
+          48,
+          40,
+          0,
+          158,
+          28,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          33,
+          132,
+          40,
+          1,
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        [
+          8,
+          1,
+          0,
+          1229,
+          433,
+          16,
+          0,
+          25,
+          30,
+          1,
+          0
+        ],
+        [
+          94,
+          1,
+          5,
+          1484,
+          2997,
+          38,
+          5,
+          175,
+          54,
+          7,
+          0
+        ],
+        [
+          1227,
+          5,
+          0,
+          162,
+          57,
+          1107,
+          5,
+          3,
+          24,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          41,
+          40,
+          3,
+          4596,
+          3,
+          1,
+          1,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          209,
+          96,
+          2,
+          2,
+          903,
+          1,
+          1,
+          0
+        ],
+        [
+          15,
+          0,
+          0,
+          0,
+          4,
+          5,
+          0,
+          1,
+          152,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          5,
+          1,
+          0,
+          0,
+          0,
+          20,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "confusion_labels": [
+        "Normal",
+        "Analysis",
+        "Backdoor",
+        "DoS",
+        "Exploits",
+        "Fuzzers",
+        "Generic",
+        "Reconnaissance",
+        "Shellcode",
+        "Worms",
+        "Anomaly"
+      ],
+      "notes": "Seuils fixés uniquement sur validation : rappel maximal sous FPR XGBoost ≤ 2 %, puis récupération Isolation Forest sous +0,5 point FPR. Même test isolé que le benchmark principal, pas un nouveau test indépendant."
+    }
+  },
+  "methods": {
+    "xgboost": {
+      "precision": 0.9270724713242962,
+      "recall": 0.9413879819994706,
+      "fpr": 0.09072972972972973,
+      "accuracy": 0.926954282660448,
+      "f1_binary": 0.9341753863666215,
+      "pr_auc": 0.9888624734694718,
+      "roc_auc": 0.9848256797894692,
+      "macro_f1": 0.5414701920059102,
+      "tn": 33643,
+      "fp": 3357,
+      "fn": 2657,
+      "tp": 42675,
+      "latency_ms_1000": 65.59557299999597,
+      "train_seconds": null,
+      "per_class": [
+        {
+          "classe": "Normal",
+          "support": 37000,
+          "recall": 0.9092702702702703,
+          "detection_recall": 0.9092702702702703
+        },
+        {
+          "classe": "Analysis",
+          "support": 677,
+          "recall": 0.007385524372230428,
+          "detection_recall": 0.9187592319054653
+        },
+        {
+          "classe": "Backdoor",
+          "support": 583,
+          "recall": 0.08404802744425385,
+          "detection_recall": 0.9965694682675815
+        },
+        {
+          "classe": "DoS",
+          "support": 4089,
+          "recall": 0.5989239422841771,
+          "detection_recall": 0.99168500855955
+        },
+        {
+          "classe": "Exploits",
+          "support": 11132,
+          "recall": 0.688196191160618,
+          "detection_recall": 0.9802371541501976
+        },
+        {
+          "classe": "Fuzzers",
+          "support": 6062,
+          "recall": 0.35648300890795115,
+          "detection_recall": 0.6207522269877928
+        },
+        {
+          "classe": "Generic",
+          "support": 18871,
+          "recall": 0.9704308197763765,
+          "detection_recall": 0.9994170950135128
+        },
+        {
+          "classe": "Reconnaissance",
+          "support": 3496,
+          "recall": 0.8366704805491991,
+          "detection_recall": 0.995137299771167
+        },
+        {
+          "classe": "Shellcode",
+          "support": 378,
+          "recall": 0.8941798941798942,
+          "detection_recall": 0.9523809523809523
+        },
+        {
+          "classe": "Worms",
+          "support": 44,
+          "recall": 0.5909090909090909,
+          "detection_recall": 0.9772727272727273
+        }
+      ],
+      "confusion": [
+        [
+          33643,
+          339,
+          0,
+          48,
+          286,
+          2477,
+          2,
+          9,
+          193,
+          3,
+          0
+        ],
+        [
+          55,
+          5,
+          14,
+          431,
+          98,
+          74,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          5,
+          49,
+          366,
+          78,
+          74,
+          0,
+          0,
+          9,
+          0,
+          0
+        ],
+        [
+          34,
+          12,
+          16,
+          2449,
+          1352,
+          117,
+          4,
+          34,
+          69,
+          2,
+          0
+        ],
+        [
+          220,
+          24,
+          42,
+          2322,
+          7661,
+          264,
+          16,
+          338,
+          236,
+          9,
+          0
+        ],
+        [
+          2299,
+          10,
+          28,
+          891,
+          378,
+          2161,
+          1,
+          7,
+          286,
+          1,
+          0
+        ],
+        [
+          11,
+          0,
+          4,
+          79,
+          382,
+          32,
+          18313,
+          0,
+          44,
+          6,
+          0
+        ],
+        [
+          17,
+          0,
+          2,
+          235,
+          216,
+          7,
+          1,
+          2925,
+          91,
+          2,
+          0
+        ],
+        [
+          18,
+          0,
+          1,
+          0,
+          7,
+          12,
+          0,
+          2,
+          338,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          14,
+          2,
+          0,
+          0,
+          0,
+          26,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "confusion_labels": [
+        "Normal",
+        "Analysis",
+        "Backdoor",
+        "DoS",
+        "Exploits",
+        "Fuzzers",
+        "Generic",
+        "Reconnaissance",
+        "Shellcode",
+        "Worms",
+        "Anomaly"
+      ],
+      "notes": "Seuils fixés uniquement sur validation : rappel maximal sous FPR XGBoost ≤ 2 %, puis récupération Isolation Forest sous +0,5 point FPR. Même test isolé que le benchmark principal, pas un nouveau test indépendant."
+    },
+    "hybrid": {
+      "precision": 0.9270724713242962,
+      "recall": 0.9413879819994706,
+      "fpr": 0.09072972972972973,
+      "accuracy": 0.926954282660448,
+      "f1_binary": 0.9341753863666215,
+      "pr_auc": 0.9888624734694718,
+      "roc_auc": 0.9848256797894692,
+      "macro_f1": 0.5414701920059102,
+      "tn": 33643,
+      "fp": 3357,
+      "fn": 2657,
+      "tp": 42675,
+      "latency_ms_1000": 111.52804800002514,
+      "train_seconds": null,
+      "per_class": [
+        {
+          "classe": "Normal",
+          "support": 37000,
+          "recall": 0.9092702702702703,
+          "detection_recall": 0.9092702702702703
+        },
+        {
+          "classe": "Analysis",
+          "support": 677,
+          "recall": 0.007385524372230428,
+          "detection_recall": 0.9187592319054653
+        },
+        {
+          "classe": "Backdoor",
+          "support": 583,
+          "recall": 0.08404802744425385,
+          "detection_recall": 0.9965694682675815
+        },
+        {
+          "classe": "DoS",
+          "support": 4089,
+          "recall": 0.5989239422841771,
+          "detection_recall": 0.99168500855955
+        },
+        {
+          "classe": "Exploits",
+          "support": 11132,
+          "recall": 0.688196191160618,
+          "detection_recall": 0.9802371541501976
+        },
+        {
+          "classe": "Fuzzers",
+          "support": 6062,
+          "recall": 0.35648300890795115,
+          "detection_recall": 0.6207522269877928
+        },
+        {
+          "classe": "Generic",
+          "support": 18871,
+          "recall": 0.9704308197763765,
+          "detection_recall": 0.9994170950135128
+        },
+        {
+          "classe": "Reconnaissance",
+          "support": 3496,
+          "recall": 0.8366704805491991,
+          "detection_recall": 0.995137299771167
+        },
+        {
+          "classe": "Shellcode",
+          "support": 378,
+          "recall": 0.8941798941798942,
+          "detection_recall": 0.9523809523809523
+        },
+        {
+          "classe": "Worms",
+          "support": 44,
+          "recall": 0.5909090909090909,
+          "detection_recall": 0.9772727272727273
+        }
+      ],
+      "confusion": [
+        [
+          33643,
+          339,
+          0,
+          48,
+          286,
+          2477,
+          2,
+          9,
+          193,
+          3,
+          0
+        ],
+        [
+          55,
+          5,
+          14,
+          431,
+          98,
+          74,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          5,
+          49,
+          366,
+          78,
+          74,
+          0,
+          0,
+          9,
+          0,
+          0
+        ],
+        [
+          34,
+          12,
+          16,
+          2449,
+          1352,
+          117,
+          4,
+          34,
+          69,
+          2,
+          0
+        ],
+        [
+          220,
+          24,
+          42,
+          2322,
+          7661,
+          264,
+          16,
+          338,
+          236,
+          9,
+          0
+        ],
+        [
+          2299,
+          10,
+          28,
+          891,
+          378,
+          2161,
+          1,
+          7,
+          286,
+          1,
+          0
+        ],
+        [
+          11,
+          0,
+          4,
+          79,
+          382,
+          32,
+          18313,
+          0,
+          44,
+          6,
+          0
+        ],
+        [
+          17,
+          0,
+          2,
+          235,
+          216,
+          7,
+          1,
+          2925,
+          91,
+          2,
+          0
+        ],
+        [
+          18,
+          0,
+          1,
+          0,
+          7,
+          12,
+          0,
+          2,
+          338,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          14,
+          2,
+          0,
+          0,
+          0,
+          26,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "confusion_labels": [
+        "Normal",
+        "Analysis",
+        "Backdoor",
+        "DoS",
+        "Exploits",
+        "Fuzzers",
+        "Generic",
+        "Reconnaissance",
+        "Shellcode",
+        "Worms",
+        "Anomaly"
+      ],
+      "notes": "Seuils fixés uniquement sur validation : rappel maximal sous FPR XGBoost ≤ 2 %, puis récupération Isolation Forest sous +0,5 point FPR. Même test isolé que le benchmark principal, pas un nouveau test indépendant."
+    }
+  },
+  "hybrid_delta": {
+    "extra_tp": 0,
+    "extra_fp": 0,
+    "delta_recall": 0.0,
+    "delta_fpr": 0.0
+  },
+  "validation_delta": {
+    "extra_tp": 0,
+    "extra_fp": 0,
+    "delta_recall": 0.0,
+    "delta_fpr": 0.0
+  }
+}
