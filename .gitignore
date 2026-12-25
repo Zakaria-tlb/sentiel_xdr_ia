@@ -1,0 +1,39 @@
+# Python / environments
+.venv/
+.venv_old/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Raw datasets, caches and private exports
+data/
+datasets/
+.work/
+artifacts_retrained/
+*.csv
+*.pcap
+*.pcapng
+*.parquet
+*.zip
+*.log
+exports/
+
+# Local preferences and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.streamlit/secrets.toml
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Keep the bundled pretrained artifacts/ directory in Git.
+# Do not ignore .joblib, .ubj or benchmark JSON files globally.
